@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en" id="root">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Login – Lorem Ipsum Institute of Technology</title>
+    <link href="./css/bootstrap.css" rel="stylesheet">
+    <link href="./css/common.css" rel="stylesheet">
+    <link href="./css/login.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <!-- Exercise 3: Skip link -->
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Header region-->
+    <header class="container-fluid d-none d-lg-block my-4 header" role="banner">
+        <div class="container">
+            <div class="row no-gutters">
+                <div class="col-8 media">
+                    <!-- Exercise 5: alt text on logo -->
+                    <img class="align-self-center mr-3 rounded-right logo"
+                         src="./img/logo.jpg"
+                         alt="Lorem Ipsum Institute of Technology logo">
+                    <div class="media-body align-self-center">
+                        <h1 class="mb-0 title">Lorem Ipsum<br>Institute of Technology</h1>
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="btn-toolbar justify-content-end">
+                        <div class="btn-group btn-group-sm">
+                            <button class="btn btn-dark font-increase-button"
+                                    id="font-increase-button"
+                                    aria-label="Increase font size">A+</button>
+                            <button class="btn btn-dark font-decrease-button"
+                                    id="font-decrease-button"
+                                    aria-label="Decrease font size">A-</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+   <!-- Navigation region-->
+    <nav class="container-fluid bg-dark nav">
+        <div class="container">
+            <div class="navbar navbar-dark bg-dark navbar-expand-lg px-0">
+                <div class="navbar-brand d-lg-none">
+                    <img class="rounded-right" src="./img/logo.jpg" width="40" height="40">
+                </div>
+                <button class="navbar-toggler" type="button" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="nav-bar-content">
+                    <ul class="navbar-nav mr-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="./" aria-label="Homepage">Homepage</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="nav-bar-faculties" aria-label="Faculties" role="button" aria-haspopup="true" aria-expanded="false">Faculties</a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Applied+sciences">Applied sciences</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Architecture+%26+planning">Architecture &amp; planning</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Construction+%26+environment">Construction &amp; environment</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Engineering">Engineering</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Health+%26+social+sciences">Health &amp; social sciences</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="nav-bar-education" aria-label="Education &amp; research" role="button" aria-haspopup="true" aria-expanded="false">Education &amp; research</a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Bachelor">Bachelor</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Master">Master</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Continuing+education">Continuing education</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Doctorate">Doctorate</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="nav-bar-industry" aria-label="Industry &amp; partners" role="button" aria-haspopup="true" aria-expanded="false">Industry &amp; partners</a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Public+relations">Public relations</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Commercialization">Commercialization</a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="./empty.html?title=Sponsors+%26+partners">Sponsors &amp; partners</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./login.html" aria-label="Login">Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="d-lg-none">
+                <div class="btn-toolbar justify-content-end">
+                    <div class="btn-group btn-group-sm">
+                        <button class="btn btn-dark font-increase-button"
+                                aria-label="Increase font size">
+                            A+
+                        </button>
+
+                        <button class="btn btn-dark font-decrease-button"
+                                aria-label="Decrease font size">
+                            A-
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN content-->
+    <main class="container main" id="main">
+        <div class="row no-gutters">
+
+            <!-- ===== LOGIN FORM ===== -->
+            <div class="col-12 col-md-5 mt-4 login">
+                <div class="p-4 mr-md-3 bg-white">
+                    <h2 class="text-primary mb-4 title">Login</h2>
+
+                    <!-- Exercise 4: role="alert" makes errors announced immediately by screen readers -->
+                    <div class="text-danger mb-4 d-none subtitle"
+                         id="login-error"
+                         role="alert"
+                         aria-live="assertive">Please correct the error(s)</div>
+                    <ul class="sr-only" id="login-error-list" aria-live="polite"></ul>
+
+                    <form id="login-form" novalidate aria-label="Login form">
+
+                        <!-- Exercise 4 (Reading order): Label is now BEFORE the input in the DOM.
+                             Original code had input first, label second with negative CSS top offset —
+                             visually fine but screen readers read the input before knowing its label.
+                             Using <label for="..."> properly associates label and input. -->
+                        <div class="form-group">
+                            <label for="login-email-control">Email</label>
+                            <input class="form-control"
+                                   id="login-email-control"
+                                   type="email"
+                                   placeholder="name@example.com"
+                                   required
+                                   aria-required="true"
+                                   aria-describedby="login-email-error">
+                            <small class="invalid-feedback" id="login-email-error" role="alert"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="login-password-control">Password</label>
+                            <input class="form-control"
+                                   id="login-password-control"
+                                   type="password"
+                                   placeholder="Password"
+                                   aria-describedby="login-password-error">
+                            <small class="invalid-feedback" id="login-password-error" role="alert"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="form-check">
+                                <input class="form-check-input"
+                                       type="checkbox"
+                                       value="remember"
+                                       id="login-remember-control">
+                                <!-- Exercise 4: for="..." properly associates this label with the checkbox -->
+                                <label class="form-check-label" for="login-remember-control">
+                                    Keep me logged in
+                                </label>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" id="login-login-button" type="submit">Login</button>
+                        <button class="btn btn-link text-danger ml-3" id="login-forgot-button" type="button">Forgot password</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ===== REGISTER FORM ===== -->
+            <div class="col-12 col-md-7 mt-4 register">
+                <div class="p-4 bg-white">
+                    <h2 class="text-primary mb-4 title">Create new account</h2>
+
+                    <div class="text-danger mb-4 d-none subtitle"
+                         id="register-error"
+                         role="alert"
+                         aria-live="assertive">Please correct the error(s)</div>
+                    <ul class="sr-only" id="register-error-list" aria-live="polite"></ul>
+
+                    <form id="register-form" novalidate aria-label="Create new account form">
+
+                        <!-- Exercise 4: fieldset + legend properly groups related controls.
+                             Replaces generic <div> wrappers for the two sections. -->
+                        <fieldset>
+                            <legend class="form-label" id="register-basic-legend">
+                                Basic information
+                                <small class="text-secondary">(required)</small>
+                            </legend>
+
+                            <div class="form-row">
+                                <div class="form-group col-12 col-lg-6">
+                                    <label for="register-first-name-control">First name</label>
+                                    <input class="form-control"
+                                           type="text"
+                                           id="register-first-name-control"
+                                           placeholder="First name"
+                                           required
+                                           aria-required="true"
+                                           aria-describedby="register-first-name-error">
+                                    <small class="invalid-feedback" id="register-first-name-error" role="alert"></small>
+                                </div>
+                                <div class="form-group col-12 col-lg-6">
+                                    <label for="register-last-name-control">Last name</label>
+                                    <input class="form-control"
+                                           type="text"
+                                           id="register-last-name-control"
+                                           placeholder="Last name"
+                                           required
+                                           aria-required="true"
+                                           aria-describedby="register-last-name-error">
+                                    <small class="invalid-feedback" id="register-last-name-error" role="alert"></small>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-email-control">Email</label>
+                                <input class="form-control"
+                                       id="register-email-control"
+                                       type="email"
+                                       placeholder="name@example.com"
+                                       required
+                                       aria-required="true"
+                                       aria-describedby="register-email-error">
+                                <small class="invalid-feedback" id="register-email-error" role="alert"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-password-control">Password</label>
+                                <input class="form-control"
+                                       id="register-password-control"
+                                       type="password"
+                                       placeholder="Password"
+                                       required
+                                       aria-required="true"
+                                       aria-describedby="register-password-help register-password-error">
+                                <small class="invalid-feedback" id="register-password-error" role="alert"></small>
+                                <small id="register-password-help" class="form-text text-muted">
+                                    Your password must be 8–16 characters long and contain both letters and numbers.
+                                </small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="register-programme-control">Programme</label>
+                                <select class="form-control"
+                                        id="register-programme-control"
+                                        required
+                                        aria-required="true"
+                                        aria-describedby="register-programme-error">
+                                    <option value="">Please select your education or research programme</option>
+                                    <option value="bachelor">Bachelor</option>
+                                    <option value="master">Master</option>
+                                    <option value="continuing">Continuing education</option>
+                                    <option value="doctorate">Doctorate</option>
+                                </select>
+                                <small class="invalid-feedback" id="register-programme-error" role="alert"></small>
+                            </div>
+                        </fieldset>
+
+                        <!-- Exercise 4: Second fieldset for additional (optional) info -->
+                        <fieldset>
+                            <legend class="form-label" id="register-address-legend">
+                                Additional information
+                                <small class="text-secondary">(optional)</small>
+                            </legend>
+
+                            <div class="form-group">
+                                <label for="register-street-control">Street</label>
+                                <input class="form-control"
+                                       id="register-street-control"
+                                       type="text"
+                                       placeholder="Street">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group col-12 col-lg-5">
+                                    <label for="register-city-control">City</label>
+                                    <input class="form-control"
+                                           id="register-city-control"
+                                           type="text"
+                                           placeholder="City">
+                                </div>
+                                <div class="form-group col-12 col-lg-4">
+                                    <label for="register-state-control">State</label>
+                                    <input class="form-control"
+                                           id="register-state-control"
+                                           type="text"
+                                           placeholder="State">
+                                </div>
+                                <div class="form-group col-12 col-lg-3">
+                                    <label for="register-zip-control">Zip</label>
+                                    <input class="form-control"
+                                           id="register-zip-control"
+                                           type="text"
+                                           placeholder="Zip">
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <button class="btn btn-primary" id="register-register-button" type="submit">Register</button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer section-->
+    <footer class="container-fluid bg-dark mt-4 footer" role="contentinfo">
+        <div class="container text-center py-3">
+            <nav aria-label="Footer navigation">
+                <div class="row justify-content-around">
+                    <a class="col-12 col-md mr-3 text-white" href="./empty.html?title=About">About</a>
+                    <a class="col-12 col-md mr-3 text-white" href="./empty.html?title=Contact+us">Contact us</a>
+                    <a class="col-12 col-md mr-3 text-white" href="./empty.html?title=Help">Help</a>
+                    <a class="col-12 col-md mr-3 text-white" href="./empty.html?title=Terms+of+services">Terms of service</a>
+                    <a class="col-12 col-md mr-3 text-white" href="./empty.html?title=Privacy+policy">Privacy policy</a>
+                </div>
+            </nav>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="./js/jquery.js"></script>
+    <script type="text/javascript" src="./js/popper.js"></script>
+    <script type="text/javascript" src="./js/bootstrap.js"></script>
+    <script type="text/javascript" src="./js/common.js"></script>
+    <script type="text/javascript" src="./js/login.js"></script>
+</body>
+
+</html>

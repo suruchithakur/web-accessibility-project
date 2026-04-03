@@ -1,0 +1,11 @@
+/* Specific styling for the login error summary */
+#login-error {
+    color: #dc3545 !important; /* High-contrast accessible red */
+    font-weight: 700;           /* Bold for clear visibility */
+    margin-bottom: 1.5rem;      /* Keeps the spacing consistent */
+}
+
+/* Optional: Make the text-danger class more vibrant across the site */
+.text-danger {
+    color: #dc3545 !important;
+}

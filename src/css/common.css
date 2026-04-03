@@ -1,0 +1,137 @@
+/* --- Base Styles --- */
+html {
+    font-size: 1rem;
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    color: #1a1a1a; 
+    background-color: #ffffff;
+}
+
+body div,
+body p {
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+/* --- Links & Navigation --- */
+
+a {
+    text-decoration: none;
+}
+
+.main a {
+    font-size: 1rem;
+    color: #0044cc !important; 
+    text-decoration: underline !important;
+    font-weight: 500;
+}
+
+.main a:hover {
+    color: #002a99 !important;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100%;
+    left: 0;
+    background: #005fcc;
+    color: #ffffff !important;
+    padding: .5rem 1rem;
+    z-index: 9999;
+    font-weight: bold;
+}
+
+.skip-link:focus {
+    top: 0;
+    outline: 3px solid #ffbf47;
+}
+
+/* --- Typography (Headings Update) --- */
+
+/* h1: Main Site Title */
+.title {
+    font-size: 2.5rem; /* Increased size */
+    font-weight: 700;
+    color: #000000 !important; /* Forced Black */
+}
+
+/* h2: Section Headings (News, Studies, Researches) */
+h2, .news h2, .studies h2, .researches h2 {
+    font-size: 2.2rem !important; /* Larger size */
+    font-weight: 700;
+    color: #000000 !important; /* Forced Black over .text-primary */
+    margin-bottom: 1.5rem;
+}
+
+/* h3: Article Titles */
+h3, .subtitle {
+    font-size: 1.5rem !important; /* Larger size */
+    font-weight: 600;
+    color: #000000 !important; /* Forced Black over .text-info */
+}
+
+/* Ensure links inside h3 are also black unless hovered */
+h3 a {
+    color: #000000 !important;
+}
+
+h3 a:hover {
+    color: #002a99 !important;
+    text-decoration: underline !important;
+}
+
+/* --- Header & Branding --- */
+.header .logo {
+    height: 3.5rem;
+    width: 3.5rem;
+}
+
+.header .title {
+    line-height: 1.2;
+}
+
+/* --- Buttons & UI Elements --- */
+.header .font-increase-button,
+.header .font-decrease-button,
+.nav .font-increase-button,
+.nav .font-decrease-button {
+    font-size: .85rem;
+}
+
+.btn-dark {
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+}
+
+/* --- Layout --- */
+.footer,
+.header,
+.nav {
+    flex: 0 0 auto;
+}
+
+.main {
+    flex: 1 0 auto;
+}
+
+/* --- Navbar & Footer Specifics --- */
+
+.nav .nav-link,
+.footer a {
+    color: #ffffff !important;
+    text-decoration: none !important; 
+    opacity: 1;
+}
+
+.nav .navbar-nav .nav-link[aria-current="page"] {
+    text-decoration: underline !important;
+    font-weight: 700;
+}
+
+.nav .dropdown-menu .dropdown-item {
+    color: #000000 !important;
+}
