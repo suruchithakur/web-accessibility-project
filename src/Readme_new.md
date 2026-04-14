@@ -1,7 +1,7 @@
 # Web & Mobile Accessibility Project
 
 ## Overview
-This project aims to improve the accessibility of a multi-page website through semantic HTML, ARIA attributes, keyboard navigation, accessible forms, images, tables, and improved contrast. The project follows WCAG 2.1 guidelines to ensure usability for people with visual, cognitive, and motor disabilities.
+This project aims to improve the accessibility of a multi-page website through semantic HTML, ARIA attributes, keyboard navigation, accessible forms, images, tables, and improved contrast.
 
 ---
 
